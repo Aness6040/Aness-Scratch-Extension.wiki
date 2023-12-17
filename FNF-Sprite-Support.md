@@ -6,9 +6,9 @@ Q: In which Scratch mods does this Extension work?
 
 A: I think it only works on [Turbowarp](http://turbowarp.org) and its heirs like [Penguinmod](http://penguinmod.com). For [Sheeptester's Scratch GUI](http://sheeptester.github.io/scratch-gui/), I think it's very limited.
 
-# Blocks
+# Some sample scripts
 
 ## Import Sprite File
 If the menu is png, then it imports the png file which must be the spritesheet and if the menu is xml, it is to import the spritesheet data.
 
-![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/1.svg)
+
