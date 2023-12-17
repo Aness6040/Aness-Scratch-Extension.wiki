@@ -1,0 +1,1 @@
+This is the official documentation for the **FNF Sprite Support Extension**
