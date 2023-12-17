@@ -1,3 +1,11 @@
 # This is the official documentation of the **FNF Sprite Support Extension**
+Allows you to implement FNF Sprites on Scratch or just implement Spritesheets with XML.
 
-I think it only works on [Turbowarp](http://turbowarp.org) and its heirs like [Penguinmod](http://penguinmod.com). For [Sheeptester's Scratch GUI](http://sheeptester.github.io/scratch-gui/), I think it's very limited.
+### Q/A 
+Q: In which Scratch mods does this Extension work?
+
+A: I think it only works on [Turbowarp](http://turbowarp.org) and its heirs like [Penguinmod](http://penguinmod.com). For [Sheeptester's Scratch GUI](http://sheeptester.github.io/scratch-gui/), I think it's very limited.
+
+# Blocks
+
+## Import Sprite File
