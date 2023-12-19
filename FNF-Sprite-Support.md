@@ -1,10 +1,7 @@
 # This is the official documentation of the **FNF Sprite Support Extension**
 Allows you to implement FNF Sprites on Scratch or just implement Spritesheets with XML.
 
-### Q/A 
-Q: In which Scratch mods does this Extension work?
-
-A: I think it only works on [Turbowarp](http://turbowarp.org) and its heirs like [Penguinmod](http://penguinmod.com). For [Sheeptester's Scratch GUI](http://sheeptester.github.io/scratch-gui/), I think it's very limited.
+I think it only works on [Turbowarp](http://turbowarp.org) and its heirs like [Penguinmod](http://penguinmod.com). For [Sheeptester's Scratch GUI](http://sheeptester.github.io/scratch-gui/), I think it's very limited.
 
 # Some sample scripts
 
@@ -57,3 +54,11 @@ See if a frame or animation exists.
 The first block after the green flag has a string block that converts a Haxeflixel size to a Scratch size.
 And the second allows you to flip either in X or Y or both.
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/11.png)
+
+# Q & A
+## Q: How to make a spritesheet with XML data?
+A: Adobe Animate (The one who created the XML Spritesheet).
+## Q: But is it a paid app?
+A: Indeed, but there is a free alternative, it is [Spritesheet and XML Generator](https://gamebanana.com/tools/7136).
+## Q: But I just want to test the extension. I don't want to create it myself. How do I do?
+[Download](https://raw.githubusercontent.com/Aness6040/Aness-Scratch-Extension/main/svg/fnfspritesupport/scratchCat_Assets.zip) this example file, just to test.
