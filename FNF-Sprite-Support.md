@@ -48,4 +48,12 @@ I used Penguinmod to transform the array into a Scratch list
 
 ### Result
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/9.png)
+## Boolean 🤔
+See if a frame or animation exists.
+
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/10.png)
+
+## Flip Image and Haxeflixel Size to Scratch Size Converter
+The first block after the green flag has a string block that converts a Haxeflixel size to a Scratch size.
+And the second allows you to flip either in X or Y or both.
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/11.png)
