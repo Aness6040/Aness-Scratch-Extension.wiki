@@ -15,5 +15,17 @@ If the menu is png, then it imports the png file which must be the spritesheet a
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/2.png)
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/3.png)
 
+## Crop a spritesheet to get a sprite
+You have to understand that this is not only used to include an **FNF** sprite on Scratch but you can also make other spritesheets for example for **Super Mario Bros.** or **Undertale** etc... _(with the xml spritesheet method used for **FNF**)._
+
+### Now, let's move on to practice. I will take _DADDY_DEAREST_ for the example
+I will use [Skins](https://extensions.turbowarp.org/Lily/Skins.js) to show the result `https://extensions.turbowarp.org/Lily/Skins.js`
+
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/4.png)
+
+### This is the Result (WARNING: This is only the frame 'Dad idle dance0000' of _DADDY_DEAREST_)
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/5.png)
+
+
 
 
