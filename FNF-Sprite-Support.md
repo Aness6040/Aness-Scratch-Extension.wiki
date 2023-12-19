@@ -27,5 +27,8 @@ I will use [Skins](https://extensions.turbowarp.org/Lily/Skins.js) to show the r
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/5.png)
 
 
+## Animating Example
+This is an example of sprite animation done in spritesheet
 
-
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/6.png)
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/7.png)
