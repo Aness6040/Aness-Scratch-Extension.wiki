@@ -34,4 +34,4 @@ This is an example of sprite animation done in spritesheet
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/7.png)
 
 ### This is the Result
-![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/1.mp4)
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/1.gif)
