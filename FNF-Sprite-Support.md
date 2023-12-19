@@ -21,6 +21,11 @@ You have to understand that this is not only used to include an **FNF** sprite o
 ### Now, let's move on to practice. I will take _DADDY_DEAREST_ for the example
 I will use [Skins](https://extensions.turbowarp.org/Lily/Skins.js) to show the result `https://extensions.turbowarp.org/Lily/Skins.js`
 
+### This is _DADDY_DEAREST_ Spritesheet
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/DADDY_DEAREST.png)
+[Spritesheet XML Data](https://raw.githubusercontent.com/Aness6040/Aness-Scratch-Extension/main/svg/fnfspritesupport/DADDY_DEAREST.xml)
+
+
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/4.png)
 
 ### This is the Result (WARNING: This is only the frame 'Dad idle dance0000' of _DADDY_DEAREST_)
@@ -35,3 +40,12 @@ This is an example of sprite animation done in spritesheet
 
 ### This is the Result
 ![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/1.gif)
+
+## Get some XML Data
+I used Penguinmod to transform the array into a Scratch list
+
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/8.png)
+
+### Result
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/9.png)
+![](https://github.com/Aness6040/Aness-Scratch-Extension/blob/main/svg/fnfspritesupport/10.png)
